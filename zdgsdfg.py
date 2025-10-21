@@ -1,0 +1,17 @@
+character_name = input("Character’s Name: ")
+character_class = input("Character’s Class (e.g., Wizard, Rogue, Barbarian): ")
+hometown = input("Hometown: ")
+nemesis_name = input("Nemesis’s Name: ")
+print("~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~")
+print("  KINGDOM OF CODERRA - ADVENTURER'S PASSPORT")
+print("~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n")
+print(f"Name:      {character_name}")
+print(f"Class:     {character_class}")
+print(f"Origin:    {hometown}\n")
+
+print(f"Known Alias: The {hometown} {character_class}")
+
+print("\n----------------------------------------")
+print(f"CURRENT MISSION:")
+print("----------------------------------------")
+print("~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~")
